@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+
+/* Configure exact Tailwind CSS v4 Class-based Dark Mode Behavior */
+@variant dark (&:is(.dark *), &:is([data-theme="dark"] *));
+
+
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+
+}
